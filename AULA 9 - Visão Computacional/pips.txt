@@ -1,0 +1,6 @@
+python -m pip install --user --no-warn-script-location opencv-python mediapipe pyautogui "numpy<2.5,>=1.23.5"
+
+python -m pip install --user --no-warn-script-location --upgrade --force-reinstall opencv-python mediapipe pyautogui "numpy<2.5,>=1.23.5"
+
+python -m pip install --user --no-warn-script-location opencv-python mediapipe pyautogui "numpy<2.5,>=1.23.5"
+
